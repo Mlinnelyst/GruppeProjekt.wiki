@@ -94,6 +94,15 @@ Kan vi gennem et læringsspil, oplyse en bestemt målgruppe om vigtigheden i aff
 
 Hvordan kan vi oplyse (målgruppen) om vigtigheden i affaldssortering og genbrug, for at det bliver en naturlig del af målgruppens hverdag og medfører en mere klimavenlig fremtid gennem et læringsspil?
 
-
+| Komponenter             |                 | Uddybning                                                        |
+| ----------------------- | --------------- | ---------------------------------------------------------------- |
+| **Spørgeord**           | Hvordan kan ... |   Medtages altid                                                 |
+| **Aktør**               |                 |                                                                  | 
+| **Handling**            |                 |   Medtages altid                                                 |
+| **Variabel**            |                 |   Medtages altid                                                 | 
+| **Specificeringer**     |                 |                                                                  | 
+| **Forudsætninger**      |                 |                                                                  |
+| **Metodeafgrænsning**   |                 |   Medtages altid i projekter der designer noget nyt fra bunden   |  
+                          
 
 
