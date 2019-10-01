@@ -86,7 +86,7 @@
 
 Hvordan kan vi forbedre formidlingen af information om affaldssortering og de miljø- og klimarelateret ulemper mht. affald gennem udvikling af et læringsspil?
 
-**Hvordan forbedrer vi formidlingen af information om væsentligheden i affaldssortering og genbrug, for at det bliver en naturlig del af målgruppens hverdag og medfører en reducering af affaldsmængden i fremtiden gennem udvikling af et læringsspil, som forebygger essentielle klimaforandringer?**
+**Hvordan øger vi kendskabet til affaldssortering, for at det bliver en naturlig del af målgruppens hverdag og medfører øget genbrug i fremtiden, gennem udvikling af et læringsspil?**
 
 Vi siger at vi skal sortere vores affald, for at komme væsentlige klimaændringer til livs, men hvorfor skal vi sortere vores affald? Hvilke konsekvenser kommer der af vi ikke sortere og genanvender affald?
 
