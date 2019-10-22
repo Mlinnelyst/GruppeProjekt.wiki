@@ -10,3 +10,6 @@
 
 ## Uge 40
 [Logbog 01-10-19](https://github.com/Mlinnelyst/GruppeProjekt/wiki/Logbog-01-10-2019)
+
+## Uge 43
+[Logbog 22-10-19](https://github.com/Mlinnelyst/GruppeProjekt/wiki/Logbog-22-10-2019)
